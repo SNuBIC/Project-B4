@@ -2,8 +2,7 @@
 Implementation and experiments on nonlinear closure techniques for moment systems based on orthogonal polynomials 
 ## Publications
 - **Nonlinear Closures for Moment Equations Based on Orthogonal Polynomials**  
-  arXiv preprint, 2024.  
-  https://doi.org/10.48550/arXiv.2407.05894
+https://epubs.siam.org/doi/full/10.1137/24M1679069
 ## Related Repository
 The implementation is available at:  
 https://github.com/EdaYilmazAcom/GramianClosure.git
